@@ -1,0 +1,396 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>プライバシーポリシー / Privacy Policy — FolioCraft（自動フォトアルバムメーカー）</title>
+    <style>
+      :root {
+        --bg: #faf6ee;
+        --card: #ffffff;
+        --ink: #1e293b;
+        --muted: #475569;
+        --subtle: #64748b;
+        --border: #e7dfd1;
+        --accent: #c2592b;
+        --accent-soft: #fdf2ec;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      html {
+        scroll-behavior: smooth;
+      }
+
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--ink);
+        font-family:
+          'Yu Gothic UI',
+          'Hiragino Sans',
+          'Segoe UI',
+          -apple-system,
+          BlinkMacSystemFont,
+          sans-serif;
+        line-height: 1.75;
+        -webkit-font-smoothing: antialiased;
+      }
+
+      .wrap {
+        max-width: 820px;
+        margin: 0 auto;
+        padding: 36px 20px 64px;
+      }
+
+      header.hero {
+        background: var(--card);
+        border: 1px solid var(--border);
+        border-radius: 16px;
+        padding: 28px 32px;
+        box-shadow: 0 10px 28px rgba(30, 41, 59, 0.05);
+        margin-bottom: 24px;
+      }
+
+      .brand-row {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        margin-bottom: 12px;
+      }
+
+      .brand-pill {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        padding: 4px 12px;
+        border-radius: 999px;
+        background: var(--accent-soft);
+        color: var(--accent);
+        font-size: 13px;
+        font-weight: 700;
+        letter-spacing: 0.02em;
+      }
+
+      nav.lang-switch {
+        display: inline-flex;
+        gap: 8px;
+      }
+
+      nav.lang-switch a {
+        text-decoration: none;
+        font-size: 13px;
+        font-weight: 600;
+        color: var(--accent);
+        background: var(--accent-soft);
+        padding: 5px 12px;
+        border-radius: 8px;
+        border: 1px solid rgba(194, 89, 43, 0.2);
+      }
+
+      nav.lang-switch a:hover {
+        background: var(--accent);
+        color: #ffffff;
+      }
+
+      h1 {
+        margin: 6px 0 6px;
+        font-size: 26px;
+        line-height: 1.35;
+        color: #0f172a;
+      }
+
+      .meta {
+        margin: 0;
+        font-size: 14px;
+        color: var(--subtle);
+      }
+
+      section.policy-card {
+        background: var(--card);
+        border: 1px solid var(--border);
+        border-radius: 16px;
+        padding: 32px;
+        box-shadow: 0 10px 28px rgba(30, 41, 59, 0.04);
+        margin-bottom: 28px;
+      }
+
+      .section-tag {
+        display: inline-block;
+        font-size: 12px;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 0.08em;
+        color: var(--accent);
+        margin-bottom: 6px;
+      }
+
+      h2 {
+        margin: 0 0 18px;
+        padding-bottom: 12px;
+        border-bottom: 2px solid var(--border);
+        font-size: 22px;
+        color: #0f172a;
+      }
+
+      h3 {
+        margin: 24px 0 8px;
+        font-size: 16px;
+        color: #0f172a;
+        display: flex;
+        align-items: center;
+        gap: 8px;
+      }
+
+      h3::before {
+        content: '';
+        width: 4px;
+        height: 16px;
+        border-radius: 2px;
+        background: var(--accent);
+        flex-shrink: 0;
+      }
+
+      p {
+        margin: 0 0 12px;
+        color: var(--muted);
+        font-size: 15px;
+      }
+
+      ul {
+        margin: 6px 0 14px;
+        padding-left: 22px;
+        color: var(--muted);
+        font-size: 15px;
+      }
+
+      li {
+        margin-bottom: 6px;
+      }
+
+      code {
+        font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+        font-size: 13px;
+        background: #f1ede4;
+        color: #7c2d12;
+        padding: 1px 6px;
+        border-radius: 5px;
+      }
+
+      .policy-card a,
+      footer a {
+        color: var(--accent);
+        text-decoration: none;
+        font-weight: 600;
+      }
+
+      .policy-card a:hover,
+      footer a:hover {
+        text-decoration: underline;
+      }
+
+      .contact-box {
+        margin-top: 10px;
+        padding: 16px 18px;
+        border-radius: 12px;
+        background: #faf8f4;
+        border: 1px solid var(--border);
+      }
+
+      .contact-box p {
+        margin: 4px 0;
+      }
+
+      footer {
+        text-align: center;
+        font-size: 13px;
+        color: var(--subtle);
+        margin-top: 16px;
+      }
+
+      @media (max-width: 600px) {
+        header.hero,
+        section.policy-card {
+          padding: 22px 18px;
+        }
+        h1 {
+          font-size: 21px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <header class="hero">
+        <div class="brand-row">
+          <span class="brand-pill">FolioCraft / 自動フォトアルバムメーカー</span>
+          <nav class="lang-switch" aria-label="Language switch">
+            <a href="./support/">サポート / Support</a>
+            <a href="#ja">日本語</a>
+            <a href="#en">English</a>
+          </nav>
+        </div>
+        <h1>プライバシーポリシー / Privacy Policy</h1>
+        <p class="meta">制定日・最終更新日 / Effective &amp; Last Updated: 2026年12月8日 (December 8, 2026)</p>
+      </header>
+
+      <!-- 日本語版 -->
+      <section id="ja" class="policy-card" lang="ja">
+        <span class="section-tag">Japanese</span>
+        <h2>FolioCraft（自動フォトアルバムメーカー）プライバシーポリシー</h2>
+
+        <h3>1. 基本方針</h3>
+        <p>
+          <strong>FolioCraft（自動フォトアルバムメーカー）</strong>（以下「本アプリ」）は、ユーザーのプライバシーを尊重します。
+          本アプリにおける写真の読み込み、EXIF メタデータの解析、顔検出・美顔補正、アルバムレイアウト生成、および
+          JPEG / PNG / PDF への書き出し処理は、<strong>すべてユーザーの端末ローカル環境内で完結</strong>します。
+          開発者が運営する外部サーバーへ写真データや個人情報を送信・収集・保存することはありません。
+        </p>
+
+        <h3>2. 本アプリが収集しない情報</h3>
+        <p>本アプリは、以下の情報を一切収集・送信・第三者共有しません。</p>
+        <ul>
+          <li>ユーザーが選択・読み込みした写真画像ファイル本体</li>
+          <li>写真に含まれる EXIF 情報（撮影日時、カメラ機種、GPS 位置情報など）</li>
+          <li>顔検出・自動トリミング・美顔補正の解析データ（本アプリ同梱のローカル AI によりオフライン処理）</li>
+          <li>作成したアルバム内容、ページコメント、<code>.foliocraft</code> プロジェクトデータ</li>
+          <li>氏名・メールアドレス等のアカウント情報、アクセス解析、行動トラッキング、広告識別子（広告 ID）</li>
+        </ul>
+
+        <h3>3. 端末ローカルに保存されるデータ</h3>
+        <p>本アプリは、動作高速化および設定保持のため、以下のデータをお客様の端末内（アプリデータフォルダまたはお客様が指定した保存先）にのみ保存します。</p>
+        <ul>
+          <li>高速表示用サムネイル画像キャッシュ、変換済み画像・プレビューキャッシュ（<code>decoded-cache</code> / <code>preview-cache</code>）、表示済み地図タイル画像キャッシュ（<code>tile-cache-v2</code>）、および GPS 地名取得キャッシュ（<code>geocode-cache.json</code>）</li>
+          <li>自動保存下書きおよび最近使ったファイル一覧（<code>autosave-draft.foliocraft</code> / <code>recent-projects.json</code>）</li>
+          <li>Microsoft Store ライセンス状態のオフライン確認用暗号化キャッシュ（OS の暗号化保護機能を用いた <code>license-cache.json</code>）</li>
+          <li>お客様が明示的に保存を実行したプロジェクトファイル（<code>.foliocraft</code> / <code>.zip</code>）および書き出し出力ファイル（JPEG / PNG / PDF / HTML / MP4 / WebM）</li>
+          <li>「スマホから取り込む（QR）」機能でローカル Wi-Fi 経由で受信した写真ファイル（<code>ピクチャ\FolioCraft Imports</code> フォルダへ保存）</li>
+        </ul>
+        <p>これらのデータに開発者が外部からアクセスすることはありません。</p>
+
+        <h3>4. 外部サービスとの通信について</h3>
+        <p>本アプリが外部ネットワークと通信するのは、以下の機能を利用する場合のみです。</p>
+        <ul>
+          <li>
+            <strong>ローカル Wi-Fi（同一 LAN 内）でのスマホ連携転送（「スマホ連携」利用時のみ）</strong>：<br />
+            「スマホ連携（QR 取り込み・アルバム転送）」画面を開いている間のみ、お客様の PC と同一のローカル Wi-Fi ネットワーク内にワンタイムトークン付きの一時 HTTP サーバーを起動し、スマートフォンと直接送受信します。写真やアルバムデータが開発者サーバーや外部インターネットを経由することはありません。画面を閉じると即座にサーバーは停止します。
+          </li>
+          <li>
+            <strong>地図タイル画像・地名の取得（GPS 地図機能利用時のみ）</strong>：<br />
+            写真の GPS 座標に基づくルート地図ページを表示・書き出し、または地点名の自動取得を実行する際、タイル座標（Z/X/Y）や該当スポットの緯度・経度のみを以下の外部地図提供元へ送信します。写真画像本体・撮影日時・個人の特定につながる情報は送信されません。<br />
+            ・OpenStreetMap / Nominatim（<code>tile.openstreetmap.org</code> / <code>nominatim.openstreetmap.org</code>）<br />
+            ・Esri / ArcGIS Online（<code>server.arcgisonline.com</code>）<br />
+            ・国土地理院（<code>cyberjapandata.gsi.go.jp</code> / <code>mreversegeocoder.gsi.go.jp</code>）<br />
+            ※地図表示を「オフ」にしている場合、地図提供元への通信は一切発生しません。
+          </li>
+          <li>
+            <strong>Microsoft Store 決済およびライセンス確認</strong>：<br />
+            Microsoft Store 版における利用権の取得・復元、および買い切り永続アドオン「FolioCraft Pro」のアプリ内購入処理は、すべて Microsoft 公式ストア基盤（<code>Windows.Services.Store</code>）を通じて行われます。クレジットカード番号等の決済情報を開発者が取得・保持することはありません。
+          </li>
+        </ul>
+
+        <h3>5. 子どものプライバシー</h3>
+        <p>
+          本アプリは個人情報を収集・送信しない設計であるため、13 歳未満（または各法域で定められた年齢未満）のお子様から意図的に個人情報を収集することはありません。
+        </p>
+
+        <h3>6. 本ポリシーの改定</h3>
+        <p>
+          法令の改正や本アプリの機能変更等に伴い、本プライバシーポリシーの内容を改定することがあります。改定後のポリシーは、本ページへ掲載した時点から効力を生じるものとします。
+        </p>
+
+        <h3>7. お問い合わせ</h3>
+        <p>本プライバシーポリシーや本アプリのデータの取り扱いに関するご質問は、下記窓口までご連絡ください。</p>
+        <div class="contact-box">
+          <p><strong>発行元 / 開発者：</strong> AdaKen</p>
+          <p><strong>お問い合わせメール：</strong> <a href="mailto:adakendev@gmail.com">adakendev@gmail.com</a></p>
+        </div>
+      </section>
+
+      <!-- English Version -->
+      <section id="en" class="policy-card" lang="en">
+        <span class="section-tag">English</span>
+        <h2>FolioCraft Privacy Policy</h2>
+
+        <h3>1. Overview</h3>
+        <p>
+          <strong>FolioCraft</strong> respects your privacy. Photo import, EXIF metadata parsing, face detection and
+          beauty retouching, automatic album layout generation, and high-resolution JPEG / PNG / PDF export all run
+          <strong>100% locally on your device</strong>. The developer does not operate any backend server to receive,
+          collect, store, or process your photos or personal information.
+        </p>
+
+        <h3>2. Information We Do Not Collect</h3>
+        <p>FolioCraft does not collect, transmit, or share any of the following:</p>
+        <ul>
+          <li>Your photo files or image contents</li>
+          <li>EXIF metadata embedded in photos (capture timestamps, camera metadata, GPS coordinates, etc.)</li>
+          <li>Face landmark and beauty retouch processing data (processed offline via bundled local AI models)</li>
+          <li>Album layouts, page comments, or <code>.foliocraft</code> project files</li>
+          <li>Account credentials, telemetry, analytics, behavioral tracking, or advertising IDs</li>
+        </ul>
+
+        <h3>3. Local Storage on Your Device</h3>
+        <p>To keep performance fast and preserve your work, FolioCraft stores data strictly on your local machine:</p>
+        <ul>
+          <li>Resized thumbnail caches, transcoded local preview caches (<code>decoded-cache</code> / <code>preview-cache</code>), cached map tiles (<code>tile-cache-v2</code>), and cached place-name lookups (<code>geocode-cache.json</code>) inside the local app data directory</li>
+          <li>Local crash-recovery draft and recent file history (<code>autosave-draft.foliocraft</code> / <code>recent-projects.json</code>)</li>
+          <li>An OS-encrypted offline license cache (<code>license-cache.json</code>) for verifying purchased Store entitlements while offline</li>
+          <li><code>.foliocraft</code> / <code>.zip</code> project files and exported JPEG / PNG / PDF / HTML / MP4 / WebM files saved to folders you choose</li>
+          <li>Photos received from your smartphone via local Wi-Fi QR Import (saved locally inside your <code>Pictures\FolioCraft Imports</code> folder)</li>
+        </ul>
+        <p>The developer has no remote access to any of this locally stored data.</p>
+
+        <h3>4. External Network Communications</h3>
+        <p>FolioCraft connects to external services only in the following specific cases:</p>
+        <ul>
+          <li>
+            <strong>Local Wi-Fi Phone Link (only while the Phone Link QR modal is open)</strong>:<br />
+            When you use the Phone Link feature (QR import or album transfer), FolioCraft temporarily starts a local HTTP server protected by a one-time random token exclusively on your local Wi-Fi network so your phone and PC can transfer files directly. No photo or album data ever passes through the internet or any developer server, and the server stops immediately when the modal closes.
+          </li>
+          <li>
+            <strong>Public Map Tile &amp; Place-Name Fetching (only when GPS map pages are enabled)</strong>:<br />
+            When rendering or exporting a travel route map, or looking up place labels for map pins, the app sends only the visible tile coordinates (Z/X/Y) or stop coordinates to public map providers. Your photo files, raw EXIF files, and personal identifiers are never transmitted.<br />
+            &bull; OpenStreetMap / Nominatim (<code>tile.openstreetmap.org</code> / <code>nominatim.openstreetmap.org</code>)<br />
+            &bull; Esri / ArcGIS Online (<code>server.arcgisonline.com</code>)<br />
+            &bull; Geospatial Information Authority of Japan / 国土地理院 (<code>cyberjapandata.gsi.go.jp</code> / <code>mreversegeocoder.gsi.go.jp</code>)<br />
+            When the map mode is set to Off, no map requests are made.
+          </li>
+          <li>
+            <strong>Microsoft Store Licensing &amp; In-App Purchases</strong>:<br />
+            License verification, purchase restoration, and purchasing the one-time "FolioCraft Pro" durable add-on
+            are handled directly by Microsoft through the official <code>Windows.Services.Store</code> platform.
+            Payment details such as credit card information are never shared with the developer.
+          </li>
+        </ul>
+
+        <h3>5. Children's Privacy</h3>
+        <p>
+          Because FolioCraft does not collect personal information from any user, we do not knowingly collect personal
+          data from children under the age of 13 (or the applicable minimum age in your jurisdiction).
+        </p>
+
+        <h3>6. Changes to This Policy</h3>
+        <p>
+          We may update this Privacy Policy from time to time to reflect app updates or legal requirements. Any updates
+          will be posted on this page with an updated effective date.
+        </p>
+
+        <h3>7. Contact Us</h3>
+        <p>If you have any questions about this Privacy Policy or how FolioCraft handles data, please contact:</p>
+        <div class="contact-box">
+          <p><strong>Publisher / Developer:</strong> AdaKen</p>
+          <p><strong>Support Email:</strong> <a href="mailto:adakendev@gmail.com">adakendev@gmail.com</a></p>
+        </div>
+      </section>
+
+      <footer>
+        &copy; 2026 AdaKen — FolioCraft (自動フォトアルバムメーカー)
+      </footer>
+    </div>
+  </body>
+</html>
