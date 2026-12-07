@@ -51,7 +51,7 @@
 本プライバシーポリシーや本アプリのデータの取り扱いに関するご質問は、下記窓口までご連絡ください。
 
 - **発行元 / 開発者**：`[AdaKen]`
-- **お問い合わせメール**：`[yamatan1217@gmail.com]`
+- **お問い合わせメール**：`[adakendev@gmail.com]`
 
 ---
 
@@ -100,4 +100,4 @@ We may update this Privacy Policy from time to time to reflect app updates or le
 If you have any questions about this Privacy Policy or how FolioCraft handles data, please contact:
 
 - **Publisher / Developer**: `[AdaKen]`
-- **Support Email**: `[yamatan1217@gmail.com]`
+- **Support Email**: `[adakendev@gmail.com]`
