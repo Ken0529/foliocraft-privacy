@@ -1,6 +1,6 @@
 # FolioCraft（自動フォトアルバムメーカー）プライバシーポリシー / Privacy Policy
 
-制定日・最終更新日 / Effective & Last Updated: 2026年12月8日 (December 8, 2026)
+制定日・最終更新日 / Effective & Last Updated: 2026年12月13日 (December 13, 2026)
 
 ---
 
@@ -8,7 +8,7 @@
 
 ### 1. 基本方針
 **FolioCraft（自動フォトアルバムメーカー）**（以下「本アプリ」）は、ユーザーのプライバシーを尊重します。
-本アプリにおける写真の読み込み、EXIF メタデータの解析、顔検出・美顔補正、アルバムレイアウト生成、および JPEG / PNG / PDF への書き出し処理は、**すべてユーザーの端末ローカル環境内で完結**します。開発者が運営する外部サーバーへ写真データや個人情報を送信・収集・保存することはありません。
+本アプリにおける写真の読み込み、EXIF メタデータの解析、顔検出・美顔補正、アルバムレイアウト生成、および JPEG / PNG / PDF への書き出し処理は、**すべてユーザーの端末ローカル環境内で完結**します。写真データや利用状況のテレメトリを自動収集・外部保存することはありません。
 
 ### 2. 本アプリが収集しない情報
 本アプリは、以下の情報を一切収集・送信・第三者共有しません。
@@ -43,6 +43,8 @@
   ※地図表示を「オフ」にしている場合、地図提供元への通信は一切発生しません。
 - **Microsoft Store 決済およびライセンス確認**
   Microsoft Store 版における利用権の取得・復元、および買い切り永続アドオン「FolioCraft Pro」のアプリ内購入処理は、すべて Microsoft 公式ストア基盤（`Windows.Services.Store`）を通じて行われます。クレジットカード番号等の決済情報を開発者が取得・保持することはありません。
+- **アプリ内フィードバック送信（ユーザーが「送信する」を押した場合のみ）**
+  ユーザーがアプリ内のフィードバック送信画面を開き、任意で入力して「送信する」ボタンを押したときのみ、入力内容と（任意添付が ON の場合のみ）アプリバージョン／OS／ファイルパス等をマスク済みの直近エラー概要を中継サーバー（Cloudflare Workers：`foliocraft-feedback.adakendev.workers.dev`）およびメール配信サービス（Resend：`api.resend.com`）経由で開発者のサポート窓口（`adakendev@gmail.com`）へ送信します。メールアドレス・写真画像・EXIF・アルバム内容・ローカルのフォルダ名やユーザー名は一切送信されず、送信操作を行わない限り通信は発生しません。
 
 ### 5. 子どものプライバシー
 本アプリは個人情報を収集・送信しない設計であるため、13 歳未満（または各法域で定められた年齢未満）のお子様から意図的に個人情報を収集することはありません。
@@ -61,7 +63,7 @@
 ## English
 
 ### 1. Overview
-**FolioCraft** respects your privacy. Photo import, EXIF metadata parsing, face detection and beauty retouching, automatic album layout generation, and high-resolution JPEG / PNG / PDF export all run **100% locally on your device**. The developer does not operate any backend server to receive, collect, store, or process your photos or personal information.
+**FolioCraft** respects your privacy. Photo import, EXIF metadata parsing, face detection and beauty retouching, automatic album layout generation, and high-resolution JPEG / PNG / PDF export all run **100% locally on your device**. FolioCraft does not automatically collect telemetry or upload your photos to any server.
 
 ### 2. Information We Do Not Collect
 FolioCraft does not collect, transmit, or share any of the following:
@@ -96,6 +98,8 @@ FolioCraft connects to external services only in the following specific cases:
   When the map mode is set to Off, no map requests are made.
 - **Microsoft Store Licensing & In-App Purchases**
   License verification, purchase restoration, and purchasing the one-time "FolioCraft Pro" durable add-on are handled directly by Microsoft through the official `Windows.Services.Store` platform. Payment details such as credit card information are never shared with the developer.
+- **In-App Feedback Submission (only when you explicitly click Send)**
+  When you open the optional in-app Feedback modal and click Send, only the message you typed and (only if the diagnostics checkbox is enabled) app version, OS version, and path-sanitized recent error summaries are sent anonymously through our feedback relay (Cloudflare Workers: `foliocraft-feedback.adakendev.workers.dev`) and email delivery provider (Resend: `api.resend.com`) to the developer support inbox (`adakendev@gmail.com`). No email address, photos, EXIF metadata, album contents, or local folder/user names are ever transmitted, and no network request occurs unless you submit the form.
 
 ### 5. Children's Privacy
 Because FolioCraft does not collect personal information from any user, we do not knowingly collect personal data from children under the age of 13 (or the applicable minimum age in your jurisdiction).
